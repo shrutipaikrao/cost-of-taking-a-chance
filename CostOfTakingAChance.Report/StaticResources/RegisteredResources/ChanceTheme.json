@@ -1,0 +1,84 @@
+{
+  "name": "Cost of Taking a Chance",
+  "dataColors": [
+    "#477D70",
+    "#152F46",
+    "#8CB7A7",
+    "#BE9864",
+    "#718AA0",
+    "#A9B6BA",
+    "#8F6F72",
+    "#C2D3CE",
+    "#60776F",
+    "#98A8BD",
+    "#B4A28D",
+    "#D4DBDC"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#152F46",
+  "tableAccent": "#477D70",
+  "good": "#477D70",
+  "neutral": "#BE9864",
+  "bad": "#B16864",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#152F46"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#152F46"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#152F46"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#152F46"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DDE5E4"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#152F46"
+              }
+            },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    }
+  }
+}
