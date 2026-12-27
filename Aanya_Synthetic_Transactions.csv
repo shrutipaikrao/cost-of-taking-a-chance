@@ -1,0 +1,361 @@
+Record_ID,Transaction_Date,Original_Description,Category,Subcategory,Amount,Currency,Country,Spending_Phase,Payment_Method,Essential_or_Discretionary,Funding_Source
+AAN-0001,01-04-2024,Bus fare,Transport,Local travel,-237,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0002,01-04-2024,Local grocery store,Groceries,Food shopping,-512,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0003,01-04-2024,Opening INR savings allocated to journey,Funding,Opening savings,155000,INR,India,Pre-departure,Bank transfer,Not applicable,Personal savings
+AAN-0004,01-04-2024,Street food,Social & dining,Eating out,-180,INR,India,Pre-departure,Cash,Discretionary,Personal savings
+AAN-0005,02-04-2024,Bus fare,Transport,Local travel,-162,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0006,04-04-2024,Fresh produce market,Groceries,Food shopping,-172,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0007,04-04-2024,Metro recharge,Transport,Local travel,-207,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0008,05-04-2024,Fresh produce market,Groceries,Food shopping,-259,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0009,05-04-2024,Prepaid mobile recharge,Mobile,Mobile plan,-299,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0010,06-04-2024,Cafe with friends,Social & dining,Eating out,-507,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0011,06-04-2024,Print and photocopy,Education,Study preparation,-295,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0012,07-04-2024,Cab to document centre,Transport,Local travel,-125,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0013,07-04-2024,Document scans,Education,Study preparation,-334,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0014,12-04-2024,Local grocery store,Groceries,Food shopping,-449,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0015,13-04-2024,Pharmacy toiletries,Personal care,Toiletries,-275,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0016,14-04-2024,English language test booking,Education,Admission preparation,-17000,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0017,15-04-2024,Fresh produce market,Groceries,Food shopping,-273,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0018,16-04-2024,Metro recharge,Transport,Local travel,-161,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0019,18-04-2024,Local grocery store,Groceries,Food shopping,-262,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0020,18-04-2024,Lunch out,Social & dining,Eating out,-321,INR,India,Pre-departure,Cash,Discretionary,Personal savings
+AAN-0021,21-04-2024,Cab to document centre,Transport,Local travel,-181,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0022,24-04-2024,Metro recharge,Transport,Local travel,-314,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0023,25-04-2024,Supermarket essentials,Groceries,Food shopping,-398,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0024,30-04-2024,Haircut and grooming,Personal care,Toiletries,-268,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0025,01-05-2024,Fresh produce market,Groceries,Food shopping,-518,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0026,02-05-2024,Family contribution toward relocation,Funding,Family support,25000,INR,India,Pre-departure,Bank transfer,Not applicable,Family support
+AAN-0027,02-05-2024,Fresh produce market,Groceries,Food shopping,-343,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0028,03-05-2024,Haircut and grooming,Personal care,Toiletries,-611,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0029,04-05-2024,Cafe with friends,Social & dining,Eating out,-169,INR,India,Pre-departure,Cash,Discretionary,Personal savings
+AAN-0030,05-05-2024,Prepaid mobile recharge,Mobile,Mobile plan,-299,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0031,07-05-2024,Supermarket essentials,Groceries,Food shopping,-266,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0032,10-05-2024,Supermarket essentials,Groceries,Food shopping,-607,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0033,12-05-2024,Fresh produce market,Groceries,Food shopping,-496,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0034,14-05-2024,Supermarket essentials,Groceries,Food shopping,-434,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0035,15-05-2024,Bus fare,Transport,Local travel,-213,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0036,15-05-2024,Metro recharge,Transport,Local travel,-266,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0037,15-05-2024,Metro recharge,Transport,Local travel,-151,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0038,17-05-2024,Cab to document centre,Transport,Local travel,-87,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0039,18-05-2024,Academic transcripts and courier,Education,Admission documents,-2100,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0040,19-05-2024,Document scans,Education,Study preparation,-187,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0041,20-05-2024,Auto rickshaw,Transport,Local travel,-317,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0042,21-05-2024,Supermarket essentials,Groceries,Food shopping,-609,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0043,24-05-2024,Passport copies and notarisation,Relocation,Documentation,-1350,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0044,25-05-2024,Haircut and grooming,Personal care,Toiletries,-641,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0045,27-05-2024,Metro recharge,Transport,Local travel,-235,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0046,28-05-2024,Metro recharge,Transport,Local travel,-125,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0047,28-05-2024,Online study material,Education,Study preparation,-340,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0048,30-05-2024,Cafe with friends,Social & dining,Eating out,-446,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0049,30-05-2024,Lunch out,Social & dining,Eating out,-492,INR,India,Pre-departure,UPI,Discretionary,Personal savings
+AAN-0050,02-06-2024,Online study material,Education,Study preparation,-221,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0051,03-06-2024,Fresh produce market,Groceries,Food shopping,-208,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0052,03-06-2024,Lunch out,Social & dining,Eating out,-559,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0053,03-06-2024,Metro recharge,Transport,Local travel,-194,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0054,05-06-2024,Lunch out,Social & dining,Eating out,-263,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0055,05-06-2024,Prepaid mobile recharge,Mobile,Mobile plan,-299,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0056,06-06-2024,Supermarket essentials,Groceries,Food shopping,-323,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0057,07-06-2024,Bus fare,Transport,Local travel,-240,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0058,07-06-2024,Student visa and application service fees,Relocation,Visa application,-9500,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0059,09-06-2024,Auto rickshaw,Transport,Local travel,-325,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0060,11-06-2024,Haircut and grooming,Personal care,Toiletries,-665,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0061,12-06-2024,Local grocery store,Groceries,Food shopping,-262,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0062,12-06-2024,Supermarket essentials,Groceries,Food shopping,-187,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0063,14-06-2024,Metro recharge,Transport,Local travel,-126,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0064,15-06-2024,Haircut and grooming,Personal care,Toiletries,-428,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0065,16-06-2024,Fresh produce market,Groceries,Food shopping,-549,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0066,18-06-2024,One-way flight Delhi to Dublin,Relocation,Flight booking,-51500,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0067,19-06-2024,Document scans,Education,Study preparation,-220,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0068,21-06-2024,Street food,Social & dining,Eating out,-260,INR,India,Pre-departure,UPI,Discretionary,Personal savings
+AAN-0069,21-06-2024,Supermarket essentials,Groceries,Food shopping,-472,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0070,23-06-2024,Metro recharge,Transport,Local travel,-168,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0071,27-06-2024,Auto rickshaw,Transport,Local travel,-69,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0072,29-06-2024,Bus fare,Transport,Local travel,-251,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0073,29-06-2024,Supermarket essentials,Groceries,Food shopping,-580,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0074,02-07-2024,Document scans,Education,Study preparation,-158,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0075,02-07-2024,Family contribution toward relocation,Funding,Family support,40000,INR,India,Pre-departure,Bank transfer,Not applicable,Family support
+AAN-0076,03-07-2024,Pharmacy toiletries,Personal care,Toiletries,-189,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0077,04-07-2024,Online study material,Education,Study preparation,-247,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0078,05-07-2024,Prepaid mobile recharge,Mobile,Mobile plan,-299,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0079,05-07-2024,Supermarket essentials,Groceries,Food shopping,-280,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0080,08-07-2024,Local grocery store,Groceries,Food shopping,-299,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0081,09-07-2024,Winter jacket and shoes,Clothing,Arrival clothing,-4900,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0082,10-07-2024,Fresh produce market,Groceries,Food shopping,-645,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0083,10-07-2024,Metro recharge,Transport,Local travel,-193,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0084,11-07-2024,Lunch out,Social & dining,Eating out,-555,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0085,12-07-2024,Cab to document centre,Transport,Local travel,-197,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0086,19-07-2024,Bus fare,Transport,Local travel,-208,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0087,19-07-2024,Cab to document centre,Transport,Local travel,-115,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0088,19-07-2024,Cab to document centre,Transport,Local travel,-251,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0089,19-07-2024,Local grocery store,Groceries,Food shopping,-440,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0090,20-07-2024,Cafe with friends,Social & dining,Eating out,-130,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0091,20-07-2024,Pharmacy toiletries,Personal care,Toiletries,-317,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0092,20-07-2024,Travel medical insurance policy,Healthcare,Annual insurance,-15500,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0093,25-07-2024,Auto rickshaw,Transport,Local travel,-389,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0094,26-07-2024,Bus fare,Transport,Local travel,-211,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0095,27-07-2024,Supermarket essentials,Groceries,Food shopping,-415,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0096,29-07-2024,Fresh produce market,Groceries,Food shopping,-549,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0097,29-07-2024,Fresh produce market,Groceries,Food shopping,-563,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0098,30-07-2024,Cafe with friends,Social & dining,Eating out,-416,INR,India,Pre-departure,UPI,Discretionary,Personal savings
+AAN-0099,03-08-2024,Local grocery store,Groceries,Food shopping,-399,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0100,04-08-2024,Luggage and travel organisers,Relocation,Travel supplies,-5800,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0101,04-08-2024,Metro recharge,Transport,Local travel,-159,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0102,05-08-2024,Bus fare,Transport,Local travel,-254,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0103,05-08-2024,Prepaid mobile recharge,Mobile,Mobile plan,-299,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0104,06-08-2024,Fresh produce market,Groceries,Food shopping,-515,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0105,08-08-2024,Supermarket essentials,Groceries,Food shopping,-418,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0106,09-08-2024,Local grocery store,Groceries,Food shopping,-487,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0107,09-08-2024,Pharmacy toiletries,Personal care,Toiletries,-417,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0108,10-08-2024,Auto rickshaw,Transport,Local travel,-249,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0109,10-08-2024,Lunch out,Social & dining,Eating out,-158,INR,India,Pre-departure,UPI,Discretionary,Personal savings
+AAN-0110,12-08-2024,Supermarket essentials,Groceries,Food shopping,-161,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0111,13-08-2024,Cab to document centre,Transport,Local travel,-95,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0112,14-08-2024,Haircut and grooming,Personal care,Toiletries,-594,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0113,14-08-2024,Metro recharge,Transport,Local travel,-329,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0114,15-08-2024,Local grocery store,Groceries,Food shopping,-164,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0115,15-08-2024,Replacement travel adapter,Unexpected,Replacement,-890,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0116,17-08-2024,Metro recharge,Transport,Local travel,-151,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0117,18-08-2024,Online study material,Education,Study preparation,-288,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0118,27-08-2024,Cafe with friends,Social & dining,Eating out,-492,INR,India,Pre-departure,Cash,Discretionary,Personal savings
+AAN-0119,27-08-2024,Print and photocopy,Education,Study preparation,-535,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0120,28-08-2024,Airport taxi and food,Relocation,Airport transfer,-1900,INR,India,Pre-departure,UPI,Essential,Personal savings
+AAN-0121,28-08-2024,Cafe with friends,Social & dining,Eating out,-269,INR,India,Pre-departure,Debit card,Discretionary,Personal savings
+AAN-0122,29-08-2024,Bus fare,Transport,Local travel,-57,INR,India,Pre-departure,Debit card,Essential,Personal savings
+AAN-0123,31-08-2024,Supermarket essentials,Groceries,Food shopping,-487,INR,India,Pre-departure,Cash,Essential,Personal savings
+AAN-0124,01-09-2024,Aldi food shop,Groceries,Supermarket,-22.37,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0125,01-09-2024,Dublin Airport bus and luggage,Relocation,Airport transfer,-22,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0126,01-09-2024,Opening EUR savings allocated to study period,Funding,Opening savings,3250,EUR,Ireland,Settlement,Bank transfer,Not applicable,Personal savings
+AAN-0127,02-09-2024,Monthly family living-cost support,Funding,Family support,650,EUR,Ireland,Settlement,Bank transfer,Not applicable,Family support
+AAN-0128,03-09-2024,Refundable tenancy security deposit,Accommodation,Refundable deposit,-825,EUR,Ireland,Settlement,Bank transfer,Essential,Personal savings
+AAN-0129,03-09-2024,Shared flat rent,Accommodation,Monthly rent,-825,EUR,Ireland,Settlement,Bank transfer,Essential,Personal savings
+AAN-0130,03-09-2024,Stationery,Education,Books and materials,-11.18,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0131,03-09-2024,Tesco meal prep,Groceries,Supermarket,-16.65,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0132,04-09-2024,"Bedding, duvet and kitchen starter kit",Relocation,Settlement supplies,-145,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0133,05-09-2024,Museum cafe,Social & dining,Leisure,-15.91,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0134,06-09-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-9.83,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0135,06-09-2024,Haircut,Personal care,Toiletries and grooming,-13.37,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0136,06-09-2024,Initial student Leap card top-up,Transport,Leap top-up,-20,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0137,06-09-2024,Lidl groceries,Groceries,Supermarket,-18.65,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0138,07-09-2024,Dinner with friends,Social & dining,Leisure,-18.14,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0139,07-09-2024,SIM-only monthly plan,Mobile,Mobile plan,-15,EUR,Ireland,Settlement,Direct debit,Essential,Personal savings
+AAN-0140,08-09-2024,Oats and vegetables,Groceries,Top-up shop,-8.87,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0141,10-09-2024,Essential raincoat,Clothing,Weather clothing,-48,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0142,12-09-2024,Cafe with classmates,Social & dining,Coffee and eating out,-8.9,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0143,12-09-2024,Shared broadband contribution,Utilities,Broadband,-15,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0144,13-09-2024,Milk and bread,Groceries,Top-up shop,-6.41,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0145,14-09-2024,Aldi food shop,Groceries,Supermarket,-30.15,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0146,14-09-2024,Cafe with classmates,Social & dining,Coffee and eating out,-6.32,EUR,Ireland,Settlement,Debit card,Discretionary,Personal savings
+AAN-0147,14-09-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-8.62,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0148,16-09-2024,Oats and vegetables,Groceries,Top-up shop,-3.13,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0149,18-09-2024,Leap card top-up,Transport,Leap top-up,-11.05,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0150,19-09-2024,First aid supplies,Healthcare,Pharmacy,-8.56,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0151,19-09-2024,Milk and bread,Groceries,Top-up shop,-10.51,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0152,19-09-2024,Museum cafe,Social & dining,Leisure,-11.22,EUR,Ireland,Settlement,Debit card,Discretionary,Personal savings
+AAN-0153,20-09-2024,Irish residence permit registration,Relocation,Immigration registration,-300,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0154,21-09-2024,Charity shop clothing,Clothing,Everyday clothing,-23.47,EUR,Ireland,Settlement,Contactless,Discretionary,Personal savings
+AAN-0155,21-09-2024,Cinema ticket,Social & dining,Leisure,-10.38,EUR,Ireland,Settlement,Debit card,Discretionary,Personal savings
+AAN-0156,21-09-2024,Stationery,Education,Books and materials,-3.86,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0157,22-09-2024,Lidl groceries,Groceries,Supermarket,-14.71,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0158,24-09-2024,Asian grocery shop,Groceries,Supermarket,-14.97,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0159,24-09-2024,Lidl groceries,Groceries,Supermarket,-14.14,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0160,24-09-2024,Lidl groceries,Groceries,Supermarket,-25.97,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0161,24-09-2024,Shared electricity and heating contribution,Utilities,Energy & waste,-38,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0162,24-09-2024,Stationery,Education,Books and materials,-3.69,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0163,24-09-2024,Tesco meal prep,Groceries,Supermarket,-31.68,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0164,25-09-2024,Leap card top-up,Transport,Leap top-up,-10.6,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0165,26-09-2024,College canteen,Social & dining,Coffee and eating out,-9.23,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0166,26-09-2024,Penneys basic clothing,Clothing,Everyday clothing,-11.09,EUR,Ireland,Settlement,Debit card,Discretionary,Personal savings
+AAN-0167,27-09-2024,Boots essentials,Personal care,Toiletries and grooming,-14.05,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0168,27-09-2024,Campus coffee,Social & dining,Coffee and eating out,-14.48,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0169,27-09-2024,Over-the-counter pharmacy,Healthcare,Pharmacy,-8.76,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0170,28-09-2024,Toiletry refill,Personal care,Toiletries and grooming,-5.91,EUR,Ireland,Settlement,Debit card,Essential,Personal savings
+AAN-0171,30-09-2024,Leap card top-up,Transport,Leap top-up,-6.12,EUR,Ireland,Settlement,Cash,Essential,Personal savings
+AAN-0172,30-09-2024,Lidl groceries,Groceries,Supermarket,-25.86,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0173,30-09-2024,Takeaway dinner,Social & dining,Coffee and eating out,-5.79,EUR,Ireland,Settlement,Cash,Discretionary,Personal savings
+AAN-0174,30-09-2024,Tesco meal prep,Groceries,Supermarket,-22.06,EUR,Ireland,Settlement,Contactless,Essential,Personal savings
+AAN-0175,02-10-2024,Cafe with classmates,Social & dining,Coffee and eating out,-6.17,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0176,02-10-2024,Charity shop clothing,Clothing,Everyday clothing,-16.81,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0177,02-10-2024,Monthly family living-cost support,Funding,Family support,650,EUR,Ireland,Student life,Bank transfer,Not applicable,Family support
+AAN-0178,02-10-2024,Over-the-counter pharmacy,Healthcare,Pharmacy,-4.85,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0179,03-10-2024,Shared flat rent,Accommodation,Monthly rent,-825,EUR,Ireland,Student life,Bank transfer,Essential,Personal savings
+AAN-0180,03-10-2024,Toiletry refill,Personal care,Toiletries and grooming,-12.68,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0181,05-10-2024,Dunnes weekly shop,Groceries,Supermarket,-22.94,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0182,07-10-2024,Lidl groceries,Groceries,Supermarket,-27.6,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0183,07-10-2024,SIM-only monthly plan,Mobile,Mobile plan,-15,EUR,Ireland,Student life,Direct debit,Essential,Personal savings
+AAN-0184,08-10-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-6.07,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0185,10-10-2024,Aldi food shop,Groceries,Supermarket,-19.15,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0186,10-10-2024,Dunnes weekly shop,Groceries,Supermarket,-26.05,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0187,11-10-2024,Leap card top-up,Transport,Leap top-up,-6.25,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0188,11-10-2024,Lidl groceries,Groceries,Supermarket,-14.99,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0189,11-10-2024,Printing credit,Education,Books and materials,-13.3,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0190,12-10-2024,Shared broadband contribution,Utilities,Broadband,-15,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0191,14-10-2024,Dunnes weekly shop,Groceries,Supermarket,-30.38,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0192,15-10-2024,Part-time cafe payroll (net),Funding,Employment,202.1,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0193,15-10-2024,Toiletry refill,Personal care,Toiletries and grooming,-10.51,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0194,16-10-2024,Dinner with friends,Social & dining,Leisure,-8.51,EUR,Ireland,Student life,Debit card,Discretionary,Personal savings
+AAN-0195,18-10-2024,Socks and layers,Clothing,Everyday clothing,-17.51,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0196,18-10-2024,Takeaway dinner,Social & dining,Coffee and eating out,-10.84,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0197,19-10-2024,Dunnes weekly shop,Groceries,Supermarket,-21.09,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0198,20-10-2024,Cinema ticket,Social & dining,Leisure,-13.72,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0199,20-10-2024,Course reading,Education,Books and materials,-3.28,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0200,21-10-2024,Aldi food shop,Groceries,Supermarket,-18.58,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0201,21-10-2024,College canteen,Social & dining,Coffee and eating out,-12.6,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0202,21-10-2024,Rice and lentils,Groceries,Top-up shop,-5.15,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0203,22-10-2024,Cafe with classmates,Social & dining,Coffee and eating out,-15.66,EUR,Ireland,Student life,Debit card,Discretionary,Personal savings
+AAN-0204,23-10-2024,Project supplies,Education,Books and materials,-5.29,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0205,23-10-2024,Tesco meal prep,Groceries,Supermarket,-25.56,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0206,23-10-2024,Tesco meal prep,Groceries,Supermarket,-32.98,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0207,24-10-2024,Milk and bread,Groceries,Top-up shop,-3.02,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0208,24-10-2024,Shared electricity and heating contribution,Utilities,Energy & waste,-43,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0209,26-10-2024,Leap card top-up,Transport,Leap top-up,-11.9,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0210,27-10-2024,Dunnes weekly shop,Groceries,Supermarket,-22.8,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0211,28-10-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-7.71,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0212,28-10-2024,Oats and vegetables,Groceries,Top-up shop,-10.13,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0213,29-10-2024,Campus coffee,Social & dining,Coffee and eating out,-6.51,EUR,Ireland,Student life,Debit card,Discretionary,Personal savings
+AAN-0214,29-10-2024,Museum cafe,Social & dining,Leisure,-14.03,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0215,29-10-2024,Part-time cafe payroll (net),Funding,Employment,227.9,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0216,30-10-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-6.62,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0217,30-10-2024,Oats and vegetables,Groceries,Top-up shop,-9.72,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0218,31-10-2024,First aid supplies,Healthcare,Pharmacy,-10.07,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0219,31-10-2024,Laundry,Personal care,Toiletries and grooming,-11.33,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0220,02-11-2024,Monthly family living-cost support,Funding,Family support,550,EUR,Ireland,Student life,Bank transfer,Not applicable,Family support
+AAN-0221,03-11-2024,Shared flat rent,Accommodation,Monthly rent,-825,EUR,Ireland,Student life,Bank transfer,Essential,Family support
+AAN-0222,03-11-2024,Toiletry refill,Personal care,Toiletries and grooming,-12.74,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0223,04-11-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-11.96,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0224,04-11-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-7.92,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0225,04-11-2024,Takeaway dinner,Social & dining,Coffee and eating out,-6.47,EUR,Ireland,Student life,Contactless,Discretionary,Part-time employment
+AAN-0226,06-11-2024,Asian grocery shop,Groceries,Supermarket,-17.32,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0227,06-11-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-9.76,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0228,07-11-2024,Asian grocery shop,Groceries,Supermarket,-14.47,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0229,07-11-2024,Campus coffee,Social & dining,Coffee and eating out,-12.64,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0230,07-11-2024,SIM-only monthly plan,Mobile,Mobile plan,-15,EUR,Ireland,Student life,Direct debit,Essential,Part-time employment
+AAN-0231,08-11-2024,Oats and vegetables,Groceries,Top-up shop,-8.51,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0232,09-11-2024,Laundry,Personal care,Toiletries and grooming,-11.34,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0233,09-11-2024,Printing credit,Education,Books and materials,-5.34,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0234,10-11-2024,Dunnes weekly shop,Groceries,Supermarket,-16.63,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0235,11-11-2024,Asian grocery shop,Groceries,Supermarket,-29.63,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0236,11-11-2024,Cinema ticket,Social & dining,Leisure,-20.88,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0237,11-11-2024,Over-the-counter pharmacy,Healthcare,Pharmacy,-9.7,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0238,12-11-2024,Shared broadband contribution,Utilities,Broadband,-15,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0239,13-11-2024,Project supplies,Education,Books and materials,-18.51,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0240,13-11-2024,Tesco meal prep,Groceries,Supermarket,-31.95,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0241,15-11-2024,Cafe with classmates,Social & dining,Coffee and eating out,-8.59,EUR,Ireland,Student life,Debit card,Discretionary,Part-time employment
+AAN-0242,15-11-2024,Part-time cafe payroll (net),Funding,Employment,380.7,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0243,16-11-2024,Cinema ticket,Social & dining,Leisure,-15.85,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0244,17-11-2024,Milk and bread,Groceries,Top-up shop,-9.67,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0245,17-11-2024,Takeaway dinner,Social & dining,Coffee and eating out,-5.69,EUR,Ireland,Student life,Debit card,Discretionary,Family support
+AAN-0246,17-11-2024,Urgent laptop charger replacement,Unexpected,Equipment repair,-129,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0247,18-11-2024,Tesco meal prep,Groceries,Supermarket,-24.24,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0248,20-11-2024,Museum cafe,Social & dining,Leisure,-20.2,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0249,20-11-2024,Stationery,Education,Books and materials,-17.51,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0250,20-11-2024,Toiletry refill,Personal care,Toiletries and grooming,-6.84,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0251,22-11-2024,GP appointment,Healthcare,GP visit,-60,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0252,24-11-2024,Aldi food shop,Groceries,Supermarket,-28.49,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0253,24-11-2024,Dunnes weekly shop,Groceries,Supermarket,-16.23,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0254,24-11-2024,Rice and lentils,Groceries,Top-up shop,-8.35,EUR,Ireland,Student life,Cash,Essential,Part-time employment
+AAN-0255,24-11-2024,Shared electricity and heating contribution,Utilities,Energy & waste,-58,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0256,25-11-2024,Rice and lentils,Groceries,Top-up shop,-4.42,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0257,27-11-2024,Charity shop clothing,Clothing,Everyday clothing,-13.62,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0258,27-11-2024,Leap card top-up,Transport,Leap top-up,-11.27,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0259,27-11-2024,Over-the-counter pharmacy,Healthcare,Pharmacy,-4.42,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0260,28-11-2024,Takeaway dinner,Social & dining,Coffee and eating out,-4.05,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0261,29-11-2024,Asian grocery shop,Groceries,Supermarket,-15.26,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0262,29-11-2024,Lidl groceries,Groceries,Supermarket,-20.29,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0263,29-11-2024,Part-time cafe payroll (net),Funding,Employment,429.3,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0264,29-11-2024,Penneys basic clothing,Clothing,Everyday clothing,-12.38,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0265,30-11-2024,Leap card top-up,Transport,Leap top-up,-10.38,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0266,30-11-2024,Lidl groceries,Groceries,Supermarket,-23.15,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0267,01-12-2024,Laundry,Personal care,Toiletries and grooming,-12.31,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0268,02-12-2024,Monthly family living-cost support,Funding,Family support,550,EUR,Ireland,Student life,Bank transfer,Not applicable,Family support
+AAN-0269,03-12-2024,Boots essentials,Personal care,Toiletries and grooming,-11.14,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0270,03-12-2024,Boots essentials,Personal care,Toiletries and grooming,-12.47,EUR,Ireland,Student life,Cash,Essential,Part-time employment
+AAN-0271,03-12-2024,Milk and bread,Groceries,Top-up shop,-4.78,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0272,03-12-2024,Shared flat rent,Accommodation,Monthly rent,-825,EUR,Ireland,Student life,Bank transfer,Essential,Personal savings
+AAN-0273,03-12-2024,Socks and layers,Clothing,Everyday clothing,-17.94,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0274,06-12-2024,Dunnes weekly shop,Groceries,Supermarket,-25.88,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0275,06-12-2024,Lidl groceries,Groceries,Supermarket,-24.82,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0276,06-12-2024,Lidl groceries,Groceries,Supermarket,-23.74,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0277,06-12-2024,Student society event,Social & dining,Leisure,-17.87,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0278,07-12-2024,Cafe with classmates,Social & dining,Coffee and eating out,-12.09,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0279,07-12-2024,SIM-only monthly plan,Mobile,Mobile plan,-15,EUR,Ireland,Student life,Direct debit,Essential,Personal savings
+AAN-0280,08-12-2024,Dunnes weekly shop,Groceries,Supermarket,-20.04,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0281,09-12-2024,Dinner with friends,Social & dining,Leisure,-20.5,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0282,09-12-2024,Dunnes weekly shop,Groceries,Supermarket,-15.64,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0283,09-12-2024,Fruit and eggs,Groceries,Top-up shop,-10.03,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0284,09-12-2024,Leap card top-up,Transport,Leap top-up,-8.73,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0285,10-12-2024,Tesco meal prep,Groceries,Supermarket,-28.8,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0286,11-12-2024,Student society event,Social & dining,Leisure,-21.9,EUR,Ireland,Student life,Debit card,Discretionary,Family support
+AAN-0287,12-12-2024,Dunnes weekly shop,Groceries,Supermarket,-23.33,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0288,12-12-2024,Shared broadband contribution,Utilities,Broadband,-15,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0289,13-12-2024,Printing credit,Education,Books and materials,-4.51,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0290,13-12-2024,Printing credit,Education,Books and materials,-3.63,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0291,15-12-2024,Aldi food shop,Groceries,Supermarket,-23.47,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0292,15-12-2024,Leap card top-up,Transport,Leap top-up,-11.97,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0293,15-12-2024,Part-time cafe payroll (net),Funding,Employment,434.75,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0294,17-12-2024,Museum cafe,Social & dining,Leisure,-19.1,EUR,Ireland,Student life,Debit card,Discretionary,Part-time employment
+AAN-0295,18-12-2024,Tesco meal prep,Groceries,Supermarket,-32.91,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0296,19-12-2024,College canteen,Social & dining,Coffee and eating out,-16.3,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0297,19-12-2024,Rice and lentils,Groceries,Top-up shop,-9.32,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0298,20-12-2024,Cafe with classmates,Social & dining,Coffee and eating out,-4.06,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0299,20-12-2024,Cinema ticket,Social & dining,Leisure,-15.04,EUR,Ireland,Student life,Cash,Discretionary,Family support
+AAN-0300,21-12-2024,Emergency dental consultation,Unexpected,Dental emergency,-125,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0301,22-12-2024,College canteen,Social & dining,Coffee and eating out,-14.64,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0302,22-12-2024,Leap card top-up,Transport,Leap top-up,-7.02,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0303,22-12-2024,Takeaway dinner,Social & dining,Coffee and eating out,-13.42,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0304,23-12-2024,Aldi food shop,Groceries,Supermarket,-31.25,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0305,23-12-2024,First aid supplies,Healthcare,Pharmacy,-12.21,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0306,23-12-2024,Oats and vegetables,Groceries,Top-up shop,-6.97,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0307,24-12-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-9.42,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0308,24-12-2024,Shared electricity and heating contribution,Utilities,Energy & waste,-77,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0309,25-12-2024,Dublin Bus / Luas top-up,Transport,Leap top-up,-6.8,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0310,25-12-2024,Lidl groceries,Groceries,Supermarket,-29.16,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0311,25-12-2024,Stationery,Education,Books and materials,-11.35,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0312,28-12-2024,Over-the-counter pharmacy,Healthcare,Pharmacy,-7.99,EUR,Ireland,Student life,Cash,Essential,Part-time employment
+AAN-0313,29-12-2024,Part-time cafe payroll (net),Funding,Employment,490.25,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0314,31-12-2024,Socks and layers,Clothing,Everyday clothing,-12.76,EUR,Ireland,Student life,Debit card,Discretionary,Personal savings
+AAN-0315,01-01-2025,Cafe with classmates,Social & dining,Coffee and eating out,-12.63,EUR,Ireland,Student life,Cash,Discretionary,Family support
+AAN-0316,01-01-2025,Lidl groceries,Groceries,Supermarket,-20.69,EUR,Ireland,Student life,Cash,Essential,Part-time employment
+AAN-0317,02-01-2025,Monthly family living-cost support,Funding,Family support,500,EUR,Ireland,Student life,Bank transfer,Not applicable,Family support
+AAN-0318,03-01-2025,Laundry,Personal care,Toiletries and grooming,-10.72,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0319,03-01-2025,Shared flat rent,Accommodation,Monthly rent,-825,EUR,Ireland,Student life,Bank transfer,Essential,Personal savings
+AAN-0320,05-01-2025,Lidl groceries,Groceries,Supermarket,-20.23,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0321,05-01-2025,Stationery,Education,Books and materials,-4.54,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0322,06-01-2025,Dublin Bus / Luas top-up,Transport,Leap top-up,-10.36,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0323,07-01-2025,SIM-only monthly plan,Mobile,Mobile plan,-15,EUR,Ireland,Student life,Direct debit,Essential,Part-time employment
+AAN-0324,08-01-2025,Cinema ticket,Social & dining,Leisure,-16.28,EUR,Ireland,Student life,Contactless,Discretionary,Personal savings
+AAN-0325,08-01-2025,Over-the-counter pharmacy,Healthcare,Pharmacy,-7.05,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0326,10-01-2025,Asian grocery shop,Groceries,Supermarket,-28.56,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0327,11-01-2025,Tesco meal prep,Groceries,Supermarket,-14.59,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0328,12-01-2025,Emergency room key replacement,Unexpected,Replacement,-65,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0329,12-01-2025,Shared broadband contribution,Utilities,Broadband,-15,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0330,13-01-2025,Dublin Bus / Luas top-up,Transport,Leap top-up,-11.13,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0331,13-01-2025,Toiletry refill,Personal care,Toiletries and grooming,-10.31,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0332,15-01-2025,Charity shop clothing,Clothing,Everyday clothing,-18.32,EUR,Ireland,Student life,Debit card,Discretionary,Family support
+AAN-0333,15-01-2025,College canteen,Social & dining,Coffee and eating out,-4.81,EUR,Ireland,Student life,Cash,Discretionary,Part-time employment
+AAN-0334,15-01-2025,College canteen,Social & dining,Coffee and eating out,-4.71,EUR,Ireland,Student life,Debit card,Discretionary,Family support
+AAN-0335,15-01-2025,Part-time cafe payroll (net),Funding,Employment,418.3,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0336,16-01-2025,First aid supplies,Healthcare,Pharmacy,-12.18,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0337,19-01-2025,Asian grocery shop,Groceries,Supermarket,-24.87,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0338,20-01-2025,Oats and vegetables,Groceries,Top-up shop,-4.38,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0339,20-01-2025,Rice and lentils,Groceries,Top-up shop,-10.11,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0340,20-01-2025,Student society event,Social & dining,Leisure,-19.87,EUR,Ireland,Student life,Cash,Discretionary,Personal savings
+AAN-0341,21-01-2025,Tesco meal prep,Groceries,Supermarket,-17.92,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0342,22-01-2025,College canteen,Social & dining,Coffee and eating out,-4.87,EUR,Ireland,Student life,Debit card,Discretionary,Family support
+AAN-0343,22-01-2025,Lidl groceries,Groceries,Supermarket,-24.44,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0344,23-01-2025,Leap card top-up,Transport,Leap top-up,-11.31,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0345,23-01-2025,Tesco meal prep,Groceries,Supermarket,-22.16,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0346,23-01-2025,Tesco meal prep,Groceries,Supermarket,-17.17,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0347,24-01-2025,Fruit and eggs,Groceries,Top-up shop,-4.96,EUR,Ireland,Student life,Debit card,Essential,Part-time employment
+AAN-0348,24-01-2025,Shared electricity and heating contribution,Utilities,Energy & waste,-73,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0349,25-01-2025,Cinema ticket,Social & dining,Leisure,-14.18,EUR,Ireland,Student life,Contactless,Discretionary,Family support
+AAN-0350,25-01-2025,Course reading,Education,Books and materials,-17.94,EUR,Ireland,Student life,Debit card,Essential,Family support
+AAN-0351,26-01-2025,Tesco meal prep,Groceries,Supermarket,-17.79,EUR,Ireland,Student life,Cash,Essential,Family support
+AAN-0352,27-01-2025,Oats and vegetables,Groceries,Top-up shop,-7.01,EUR,Ireland,Student life,Cash,Essential,Personal savings
+AAN-0353,28-01-2025,Dunnes weekly shop,Groceries,Supermarket,-16.65,EUR,Ireland,Student life,Contactless,Essential,Family support
+AAN-0354,28-01-2025,Leap card top-up,Transport,Leap top-up,-6.76,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0355,29-01-2025,Boots essentials,Personal care,Toiletries and grooming,-5.87,EUR,Ireland,Student life,Debit card,Essential,Personal savings
+AAN-0356,29-01-2025,Part-time cafe payroll (net),Funding,Employment,471.7,EUR,Ireland,Student life,Bank transfer,Not applicable,Part-time employment
+AAN-0357,29-01-2025,Penneys basic clothing,Clothing,Everyday clothing,-17.45,EUR,Ireland,Student life,Debit card,Discretionary,Part-time employment
+AAN-0358,30-01-2025,Course reading,Education,Books and materials,-5.44,EUR,Ireland,Student life,Contactless,Essential,Personal savings
+AAN-0359,30-01-2025,Leap card top-up,Transport,Leap top-up,-7.44,EUR,Ireland,Student life,Contactless,Essential,Part-time employment
+AAN-0360,31-01-2025,Campus coffee,Social & dining,Coffee and eating out,-11.48,EUR,Ireland,Student life,Cash,Discretionary,Part-time employment
